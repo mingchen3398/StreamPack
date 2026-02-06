@@ -27,7 +27,7 @@
                 app:useSimpleSummaryProvider="true" />
 
             <SeekBarPreference
-                android:max="10000"
+                android:max="25000"
                 app:defaultValue="@string/default_video_bitrate"
                 app:key="@string/video_bitrate_key"
                 app:min="500"
